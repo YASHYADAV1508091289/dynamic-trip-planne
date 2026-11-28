@@ -1,16 +1,9 @@
-# React + Vite
+ Team Members & Role
+- Yash Agrawal – Frontend Development
+- Yash Chouhan – React Components & Dynamic Pricing Logic
+- Yash Yadav – Itinerary Module & Integration
+- Vrishket Kumar– Testing & Documentation
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+https://docs.google.com/document/d/1acdtu2XFhb3jjNRk6KUrPGz2JHXZqYy8/edit?usp=sharing&ouid=110470058040618869721&rtpof=true&sd=true
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
