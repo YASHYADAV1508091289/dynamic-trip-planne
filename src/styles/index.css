@@ -1,0 +1,80 @@
+/* ===== CSS Reset & Global Styles ===== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Color palette — navy + orange */
+  --color-navy: #0b1d3a;
+  --color-navy-light: #142d54;
+  --color-navy-muted: #334e78;
+  --color-orange: #f28c28;
+  --color-orange-dark: #d97706;
+  --color-orange-light: #fff4e6;
+  --color-white: #ffffff;
+  --color-bg: #f7f8fa;
+  --color-gray: #64748b;
+  --color-gray-light: #f1f5f9;
+  --color-border: #e2e8f0;
+
+  /* Aliases used by Navbar / Footer */
+  --color-primary: var(--color-navy);
+  --color-primary-dark: #091529;
+  --color-primary-light: #e0e7f1;
+  --color-secondary: var(--color-orange);
+  --color-secondary-dark: var(--color-orange-dark);
+  --color-dark: var(--color-navy);
+
+  /* Typography */
+  --font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --max-width: 1160px;
+  --nav-height: 64px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-white);
+  color: var(--color-navy);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button, input, select {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
